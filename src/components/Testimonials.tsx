@@ -13,8 +13,8 @@ interface TestimonialData {
 const Testimonials: React.FC = () => {
   const testimonials: TestimonialData[] = [
     {
-      name: "Sarah Johnson",
-      role: "Medical Student, Band 8.5",
+      name: "Mayur Joshi",
+      role: "CS Student, Band 8.5",
       content: "The speaking practice sessions were incredibly helpful. My confidence improved dramatically, and I achieved my target score of 8.5. The personalized feedback made all the difference.",
       rating: 5
     },
@@ -25,7 +25,7 @@ const Testimonials: React.FC = () => {
       rating: 5
     },
     {
-      name: "Maria Rodriguez",
+      name: "Varsha Rathod",
       role: "Business Professional, Band 8.0",
       content: "The AI band score prediction was spot-on! It helped me track my progress and focus on areas that needed improvement. The expert coaching was exceptional.",
       rating: 5
