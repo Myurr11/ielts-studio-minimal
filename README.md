@@ -36,7 +36,6 @@ A modern, professional homepage for a fictional IELTS Institute built with React
 1. **Clone the repository**
    ```bash
    git clone <your-repo-url>
-   cd ielts-institution
    ```
 
 2. **Install dependencies**
